@@ -1,7 +1,7 @@
 {
   "season": "2026-27",
   "snapshot_date": "2026-12-05",
-  "snapshot_at": "2026-12-05T12:17:33.567679-05:00",
+  "snapshot_at": "2026-12-05T20:45:37.905084-05:00",
   "timezone": "America/New_York",
   "source": "RotoWire",
   "markets": {
@@ -47,7 +47,7 @@
       "endpoint": "https://www.rotowire.com/betting/nba/tables/player-futures.php?future=Most%20Improved%20Player",
       "success": true,
       "http_status": 200,
-      "row_count": 94,
+      "row_count": 91,
       "file": "data/2026-12-05/mip.json",
       "error": null,
       "stale": false,
@@ -93,12 +93,12 @@
       "market": "NBA Win Totals",
       "kind": "win_total",
       "endpoint": "https://www.rotowire.com/betting/nba/tables/team-futures.php?future=Win%20Totals",
-      "success": true,
+      "success": false,
       "http_status": 200,
       "row_count": 30,
       "file": "data/2026-12-05/win_totals.json",
-      "error": null,
-      "stale": false,
+      "error": "No sportsbook supplied a complete reasonable line/over/under set for: BOS, DET",
+      "stale": true,
       "source_date": "2026-12-05"
     },
     "atlantic_division": {
