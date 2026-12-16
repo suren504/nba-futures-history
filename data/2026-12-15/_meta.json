@@ -1,7 +1,7 @@
 {
   "season": "2026-27",
   "snapshot_date": "2026-12-15",
-  "snapshot_at": "2026-12-15T00:18:25.224826-05:00",
+  "snapshot_at": "2026-12-15T22:47:01.165456-05:00",
   "timezone": "America/New_York",
   "source": "RotoWire",
   "markets": {
@@ -47,7 +47,7 @@
       "endpoint": "https://www.rotowire.com/betting/nba/tables/player-futures.php?future=Most%20Improved%20Player",
       "success": true,
       "http_status": 200,
-      "row_count": 90,
+      "row_count": 89,
       "file": "data/2026-12-15/mip.json",
       "error": null,
       "stale": false,
@@ -97,7 +97,7 @@
       "http_status": 200,
       "row_count": 28,
       "file": "data/2026-12-15/win_totals.json",
-      "error": "No sportsbook supplied a complete reasonable line/over/under set for: HOU, LAL, PHI, DET, MIA, NYK, GSW, TOR, ORL, MEM, DAL, PHX",
+      "error": "No sportsbook supplied a complete reasonable line/over/under set for: SAS, CLE",
       "stale": true,
       "source_date": "2026-12-11"
     },
