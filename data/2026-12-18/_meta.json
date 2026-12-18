@@ -1,7 +1,7 @@
 {
   "season": "2026-27",
   "snapshot_date": "2026-12-18",
-  "snapshot_at": "2026-12-18T10:05:38.476121-05:00",
+  "snapshot_at": "2026-12-18T18:44:46.199386-05:00",
   "timezone": "America/New_York",
   "source": "RotoWire",
   "markets": {
@@ -35,7 +35,7 @@
       "endpoint": "https://www.rotowire.com/betting/nba/tables/player-futures.php?future=Rookie",
       "success": true,
       "http_status": 200,
-      "row_count": 22,
+      "row_count": 21,
       "file": "data/2026-12-18/roy.json",
       "error": null,
       "stale": false,
